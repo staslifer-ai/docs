@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дошка в DogPlan: думки про собаку, які видно всі разом · Станіслав Ліфер</title>
+<meta name="description" content="Стікери, стрілки, області, фото й спільний доступ: як працює дошка нотаток DogPlan для власника та кінолога.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Дошка в DogPlan: думки про собаку, які видно всі разом">
+<meta property="og:description" content="Стікери, стрілки, області, фото й спільний доступ: як працює дошка нотаток DogPlan для власника та кінолога.">
+<meta property="og:image" content="https://staslifer-ai.github.io/docs/assets/cynology/covers/dogplan-board.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://staslifer-ai.github.io/docs/dogplan-board.html">
+<meta name="og:site_name" content="Stanislav Lifer">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="canonical" href="https://staslifer-ai.github.io/docs/dogplan-board.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Дошка в DogPlan: думки про собаку, які видно всі разом", "inLanguage": "uk", "url": "https://staslifer-ai.github.io/docs/dogplan-board.html", "image": "https://staslifer-ai.github.io/docs/assets/cynology/covers/dogplan-board.png", "author": {"@type": "Person", "name": "Stanislav Lifer", "url": "https://staslifer-ai.github.io/docs/"}}</script>
+</head>
+<body>
+<style>
+  @font-face { font-family: "Fixel Display"; src: url("assets/fonts/FixelDisplay-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+  :root {
+    --paper: #f5f6f8;
+    --paper-2: #ffffff;
+    --ink: #16181d;
+    --ink-2: #565b66;
+    --ink-3: #8a8f9a;
+    --line: #dadde3;
+    --line-2: #e7e9ee;
+    --accent: #1f7a4d;
+    --accent-2: #2a9d63;
+    --accent-wash: #e7f4ec;
+    --pass: #2e7d5b;
+    --return: #b4532a;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: "SF Mono", "JetBrains Mono", "Consolas", ui-monospace, Menlo, monospace;
+    --maxw: 900px;
+  }
+
+  * { box-sizing: border-box; }
+
+  .ndd {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+    padding: clamp(16px, 4vw, 40px) clamp(16px, 5vw, 40px) 96px;
+  }
+
+  .wrap { max-width: var(--maxw); margin: 0 auto; }
+
+  .ndd::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg,#8b5cf6 0%,#e83b8c 50%,#34d399 100%); z-index: 99; }
+  @view-transition { navigation: auto; }
+
+  .ndd p { margin: 0; }
+  .ndd h1, .ndd h2, .ndd h3 { margin: 0; text-wrap: balance; font-weight: 600; }
+  .ndd a { color: var(--accent); font-weight: 600; }
+
+  /* ---- language toggle ---- */
+  .lang-toggle { position: sticky; top: 10px; z-index: 30; max-width: var(--maxw); margin: 0 auto 26px; display: flex; justify-content: flex-end; }
+  .lang-toggle .grp { display: flex; border: 1px solid var(--ink); background: var(--paper-2); box-shadow: 0 2px 10px rgba(22,24,29,0.06); }
+  .lang-toggle button { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; padding: 7px 15px; background: transparent; border: none; color: var(--ink-2); cursor: pointer; }
+  .lang-toggle button.active { background: var(--ink); color: var(--paper); }
+  .lang-toggle button + button { border-left: 1px solid var(--line); }
+  .lang-toggle button:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+
+  .ndd [data-lang-block] { display: none; }
+  .ndd[data-lang="en"] [data-lang-block="en"] { display: block; }
+  .ndd[data-lang="uk"] [data-lang-block="uk"] { display: block; }
+
+  .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+  .masthead .eyebrow {
+    display: inline-flex; align-items: center; align-self: flex-start;
+    background: var(--accent); color: #fff;
+    padding: 9px 17px 9px 15px; border-radius: 999px;
+    font-size: 12.5px; letter-spacing: 0.13em; font-weight: 600;
+    box-shadow: 0 10px 26px -12px rgba(31, 122, 77, 0.6);
+  }
+  .masthead .eyebrow::before { content: "\1F415"; margin-right: 9px; font-size: 14px; }
+  .muted { color: var(--ink-2); }
+
+  /* ---- Masthead ---- */
+  .masthead { border-top: 3px solid var(--ink); padding-top: 22px; display: flex; flex-direction: column; gap: 18px; }
+  .masthead h1 { font-family: "Fixel Display", var(--serif); font-weight: 600; font-size: clamp(38px, 7vw, 62px); line-height: 1.02; letter-spacing: -0.015em; }
+  .masthead .lede { font-size: clamp(18px, 2.4vw, 21px); color: var(--ink-2); max-width: 48ch; }
+  .masthead .lede b { color: var(--ink); font-weight: 600; }
+
+  .meta { margin-top: 6px; border: 1px solid var(--line); background: var(--paper-2); display: grid; grid-template-columns: repeat(4, 1fr); }
+  .meta .cell { padding: 14px 16px; border-right: 1px solid var(--line-2); }
+  .meta .cell:last-child { border-right: none; }
+  .meta .k { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); }
+  .meta .v { margin-top: 5px; font-size: 15px; font-weight: 600; }
+  .meta .v .sub { display: block; font-weight: 400; font-size: 13px; color: var(--ink-2); margin-top: 1px; }
+
+  /* ---- Section scaffolding ---- */
+  .sec { margin-top: clamp(46px, 7vw, 74px); }
+  .sec-head { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+  .sec-head h2 { font-family: "Fixel Display", var(--serif); font-weight: 600; font-size: clamp(24px, 3.4vw, 31px); letter-spacing: -0.01em; }
+  .sec-head .muted { font-size: 15px; max-width: 64ch; }
+
+  /* ---- Definition band ---- */
+  .thesis { border-left: 3px solid var(--accent); padding: 4px 0 4px 22px; font-family: var(--serif); font-size: clamp(20px, 2.9vw, 26px); line-height: 1.42; }
+  .thesis .em { color: var(--accent); font-style: italic; }
+
+  /* ---- Two columns ---- */
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .panel { background: var(--paper-2); border: 1px solid var(--line); padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 14px; }
+  .panel.origin { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-wash); }
+  .panel h3 { font-size: 13px; font-family: var(--mono); letter-spacing: 0.1em; text-transform: uppercase; }
+  .panel.origin h3 { color: var(--accent); }
+  .panel .note { font-size: 14px; color: var(--ink-2); }
+  .panel .big { font-size: 15.5px; line-height: 1.5; }
+  .panel .big b { font-weight: 600; }
+
+  /* ---- Pipeline diagram ---- */
+  .pipe-frame { border: 1px solid var(--line); background: var(--paper-2); padding: 22px; }
+  .pipe-scroll { overflow-x: auto; padding-bottom: 6px; }
+  .pipe { display: flex; align-items: stretch; gap: 6px; min-width: max-content; }
+  .node { font-family: var(--mono); font-size: 12px; font-weight: 600; padding: 9px 12px; border: 1px solid var(--ink); background: var(--paper-2); white-space: nowrap; display: flex; align-items: center; }
+  .node.review { border-style: dashed; border-color: var(--accent); color: var(--accent); font-weight: 500; }
+  .node.commit { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .arrow { display: flex; align-items: center; color: var(--ink-3); font-family: var(--mono); }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px 26px; margin-top: 20px; font-size: 13px; color: var(--ink-2); }
+  .legend .item { display: flex; align-items: center; gap: 8px; }
+  .swatch { width: 22px; height: 12px; border: 1px solid var(--ink); flex: none; }
+  .swatch.review { border-style: dashed; border-color: var(--accent); }
+  .swatch.commit { background: var(--ink); }
+
+  /* ---- Metrics ---- */
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); background: var(--paper-2); }
+  .metric { padding: 20px 18px; border-right: 1px solid var(--line-2); border-bottom: 1px solid var(--line-2); }
+  .metric .fig { font-family: var(--serif); font-size: 30px; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .metric .lab { font-size: 12.5px; color: var(--ink-2); margin-top: 8px; line-height: 1.35; }
+  .metric .fig .u { font-size: 17px; color: var(--accent); }
+
+  /* ---- Principles / capabilities ---- */
+  .principles { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 30px; }
+  .principle { display: grid; grid-template-columns: auto 1fr; gap: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+  .principle .idx { font-family: var(--mono); font-size: 14px; padding-top: 2px; }
+  .principle h3 { font-size: 16px; margin-bottom: 4px; }
+  .principle p { font-size: 14px; color: var(--ink-2); line-height: 1.5; }
+
+  /* ---- Highlights block ---- */
+  .resume { background: var(--ink); color: #e9eaee; padding: clamp(24px, 4vw, 40px); }
+  .resume .eyebrow { color: #86e0b0; }
+  .resume h2 { font-family: "Fixel Display", var(--serif); font-weight: 600; color: #fff; font-size: clamp(22px, 3vw, 28px); margin: 10px 0 6px; }
+  .resume .sub { color: #a7abb5; font-size: 14px; margin-bottom: 22px; }
+  .resume a { color: #86e0b0; }
+  .bullets { display: flex; flex-direction: column; gap: 16px; }
+  .bullet { display: grid; grid-template-columns: auto 1fr; gap: 14px; font-size: 15px; line-height: 1.5; }
+  .bullet .b { color: #86e0b0; font-weight: 700; }
+  .bullet b { color: #fff; font-weight: 600; }
+
+  /* ---- Attribution footer ---- */
+  .attrib { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 20px; display: flex; flex-direction: column; gap: 6px; }
+  .attrib .row { display: grid; grid-template-columns: 190px 1fr; gap: 12px; font-size: 14px; }
+  .attrib .row .k { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); padding-top: 3px; }
+  .attrib .row .v { color: var(--ink); }
+  .attrib .row .v b { font-weight: 600; }
+  .disclaimer { font-size: 12.5px; color: var(--ink-3); margin-top: 12px; line-height: 1.5; }
+
+  @media (max-width: 720px) {
+    .meta { grid-template-columns: 1fr 1fr; }
+    .meta .cell:nth-child(2) { border-right: none; }
+    .meta .cell { border-bottom: 1px solid var(--line-2); }
+    .cols2 { grid-template-columns: 1fr; }
+    .metrics { grid-template-columns: 1fr 1fr; }
+    .metric:nth-child(2n) { border-right: none; }
+    .principles { grid-template-columns: 1fr; }
+    .attrib .row { grid-template-columns: 1fr; gap: 2px; }
+  }
+
+  /* ---- site back-nav ---- */
+  .sitebar { display: flex; gap: 20px; align-items: center; margin: 0 0 22px; font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.02em; }
+  .sitebar a { color: var(--ink-2); font-weight: 600; text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+  .sitebar a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  body { margin: 0; }
+  .ndd .attrib a, .ndd p.muted a { color: var(--accent); }
+</style>
+<div class="ndd">
+  <main class="wrap">
+    <nav class="sitebar" aria-label="Сайт"><a href="cynology.html">&larr; Кінологія</a><a href="index.html">Резюме</a></nav>
+
+    <header class="masthead">
+      <span class="eyebrow">DogPlan · Дошка</span>
+      <h1>Дошка: думки про собаку, які видно всі разом</h1>
+      <p class="lede">Тут причина, там реакція, ще десь порада тренера. На дошці їх можна <b>розкласти поруч і з’єднати стрілками</b>, щоб нарешті побачити закономірність.</p>
+      <div class="meta"><div class="cell"><div class="k">Формат</div><div class="v">Стікери<span class="sub">шість кольорів, різний розмір</span></div></div><div class="cell"><div class="k">Зв’язки</div><div class="v">Стрілки<span class="sub">що з чого випливає</span></div></div><div class="cell"><div class="k">Разом</div><div class="v">Спільний доступ<span class="sub">перегляд або редагування</span></div></div><div class="cell"><div class="k">Винести</div><div class="v">PNG, PDF, текст<span class="sub">забрати дошку із собою</span></div></div></div>
+    </header>
+
+    <div class="sec">
+      <div class="sec-head"><span class="eyebrow">Головна ідея</span><h2>Поведінка — це ланцюжок, а не один запис</h2></div>
+      <p class="thesis">Пес гавкає на велосипедиста. Дошка допомагає побачити, що перед цим він <span class="em">двадцять хвилин нудьгував на повідці</span>.</p>
+<div class="cols2" style="margin-top:24px"><div class="panel"><h3>Звичайний список</h3><p class="big">Нотатки лежать одна під одною. Через місяць це довга стрічка, де все однаково важливе і нічого не знайти.</p></div><div class="panel origin"><h3>Дошка</h3><p class="big">Ситуація, реакція і наступний крок стоять поруч. Стрілка показує зв’язок, а область збирає одну тему докупи.</p></div></div>
+
+    </div>
+
+    <div class="sec">
+      <div class="sec-head"><span class="eyebrow">Структура</span><h2>Як народжується корисна дошка</h2></div>
+      <div class="pipe-frame"><div class="pipe-scroll" tabindex="0" role="group" aria-label="Шлях від ситуації до заняття"><div class="pipe"><div class="node">Ситуація</div><div class="arrow">&rarr;</div><div class="node">Реакція</div><div class="arrow">&rarr;</div><div class="node">Здогад</div><div class="arrow">&rarr;</div><div class="node review">Крок</div><div class="arrow">&rarr;</div><div class="node commit">Заняття</div></div></div>
+      <div class="legend"><div class="item"><span class="swatch review"></span> Що спробуємо</div><div class="item"><span class="swatch commit"></span> Стає подією в календарі</div></div></div>
+<div class="principles" style=margin-top:26px><div class="principle"><span class="idx">&#128221;</span><div><h3>Стікер</h3><p>До 200 символів: коротко, зате по суті. Є жирний текст, списки й кольори.</p></div></div><div class="principle"><span class="idx">&#10145;&#65039;</span><div><h3>Стрілка</h3><p>З’єднує два стікери. Перетягнув стікер — стрілка поїхала за ним.</p></div></div><div class="principle"><span class="idx">&#128193;</span><div><h3>Область</h3><p>Рамка з назвою для однієї теми. Її можна заблокувати, щоб нічого не зсунути.</p></div></div><div class="principle"><span class="idx">&#128247;</span><div><h3>Фото й файли</h3><p>Картинку можна вставити просто з буфера, а матеріал прикріпити до стікера.</p></div></div></div>
+
+    </div>
+
+    <div class="sec">
+      <div class="sec-head"><span class="eyebrow">Старт</span><h2>Три шаблони, щоб не дивитися в порожнечу</h2><p class="muted">Шаблон додає область зі стікерами та стрілками. Кожен текст у ній можна змінити.</p></div>
+      <div class="principles"><div class="principle"><span class="idx">1</span><div><h3>План заняття</h3><p>Мета, вправи, результат.</p></div></div><div class="principle"><span class="idx">2</span><div><h3>Спостереження</h3><p>Ситуація, реакція собаки, наступний крок.</p></div></div><div class="principle"><span class="idx">3</span><div><h3>Питання кінологу</h3><p>Усе, що хотів спитати, але забув на самому занятті.</p></div></div></div>
+
+    </div>
+
+    <div class="sec">
+      <div class="sec-head"><span class="eyebrow">Разом</span><h2>Одна дошка для власника й тренера</h2></div>
+      <div class="principles"><div class="principle"><span class="idx">&#128279;</span><div><h3>Запрошення</h3><p>Одне посилання — один учасник. Діє сім днів, доступ можна закрити будь-коли.</p></div></div><div class="principle"><span class="idx">&#128065;</span><div><h3>Дві ролі</h3><p>Хтось лише дивиться, хтось редагує. Керує доступом власник.</p></div></div><div class="principle"><span class="idx">&#128172;</span><div><h3>Коментарі</h3><p>Обговорення лишається біля того стікера, про який мова.</p></div></div><div class="principle"><span class="idx">&#128274;</span><div><h3>Без запрошення</h3><p>Дошку бачиш тільки ти.</p></div></div></div>
+
+    </div>
+
+    <div class="sec">
+      <div class="sec-head"><span class="eyebrow">Надійність</span><h2>Помилитися не страшно</h2></div>
+      <div class="metrics"><div class="metric"><div class="fig">50</div><div class="lab">активних дощок в одному кабінеті</div></div><div class="metric"><div class="fig">200</div><div class="lab">стікерів на дошці</div></div><div class="metric"><div class="fig">1000</div><div class="lab">стрілок між ними</div></div><div class="metric"><div class="fig">3</div><div class="lab">формати експорту</div></div></div>
+<p class="muted" style="margin-top:18px;max-width:68ch">Дію можна скасувати й повторити, а видалене дістати з кошика. Якщо дошку змінили в іншому вікні, сайт не затре твій текст мовчки: він покаже обидва варіанти й запитає, що робити.</p>
+
+    </div>
+
+    <div class="attrib"><div class="row"><span class="k">Спробувати</span><span class="v"><a href="https://dogplan.net/cabinet/boards" target="_blank" rel="noopener">Відкрити дошку &rarr;</a></span></div><div class="row"><span class="k">Хто робить</span><span class="v"><b>Станіслав Ліфер</b>: проєктую і розробляю DogPlan сам.</span></div><div class="row"><span class="k">Читати далі</span><span class="v"><a href="dog-training-plans.html">Планування</a> &middot; <a href="dogplan-dog-profile.html">Профіль собаки</a> &middot; <a href="dogplan-under-the-hood.html">DogPlan під капотом</a></span></div><p class="disclaimer">Описано те, що працює на dogplan.net у грудні 2026 року. Проєкт росте, тож деталі можуть змінюватися.</p></div>
+  </main>
+</div>
+</body>
+</html>
