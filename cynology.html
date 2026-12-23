@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Кінологія — другий світ Станіслава Ліфера</title>
-<meta name="description" content="Кінологічний світ Станіслава Ліфера: серйозне захоплення дресурою, поведінкою та кінологією — статті та власний проєкт.">
+<meta name="description" content="Кінологічний світ Станіслава Ліфера: власні проєкти DogPlan і Дурбецало, статті та фото з тренувань.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Кінологія — другий світ Станіслава Ліфера">
-<meta property="og:description" content="Дресура, поведінка та кінологія — статті та власний кінологічний проєкт.">
-<meta property="og:image" content="https://staslifer-ai.github.io/docs/assets/cynology-cover.png">
+<meta property="og:description" content="DogPlan допомагає займатися із собакою, Дурбецало відповідає на питання.">
+<meta property="og:image" content="https://staslifer-ai.github.io/docs/assets/cynology/products/cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://staslifer-ai.github.io/docs/cynology.html">
@@ -381,6 +381,40 @@
   .cyno-hero .lead{max-width:64ch}
   .cyno-sec{padding:clamp(34px,6vw,64px) 0 0}
   .proj.art-soon{opacity:.72}
+  /* ---------- Продукти: DogPlan і Дурбецало ---------- */
+  .prods{display:grid;gap:28px}
+  .prod{--ac:#ff4d8d;--on:#111;display:grid;grid-template-columns:1.05fr .95fr;background:#111;border:1px solid #2a2a2a;overflow:hidden;color:#cbc7c2}
+  .prod-txt{padding:clamp(24px,4vw,46px);display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+  .prod-name{font-family:var(--mono);font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#fff;font-weight:700;display:flex;align-items:center;gap:12px}
+  .prod-name::before{content:'';width:11px;height:11px;background:var(--ac)}
+  .prod h3{font-size:clamp(28px,4.2vw,44px);line-height:1.06;letter-spacing:-.02em;font-weight:800;color:#fff;margin:18px 0 0;text-wrap:balance}
+  .prod h3 em{font-style:normal;color:var(--ac)}
+  .prod p{font-size:16px;line-height:1.65;margin-top:16px;max-width:52ch}
+  .prod ul{list-style:none;margin:20px 0 0;display:grid;gap:9px;font-size:15px;line-height:1.5}
+  .prod li{padding-left:22px;position:relative}
+  .prod li::before{content:'';position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--ac)}
+  .prod li b{color:#fff;font-weight:600}
+  .prod-btn{margin-top:28px;background:var(--ac);color:var(--on);font-family:var(--mono);font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:16px 22px;transition:background .2s}
+  .prod-btn:hover{background:#fff}
+  .prod-btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+  .prod-state{margin-top:28px;border:1px solid var(--ac);color:var(--ac);font-family:var(--mono);font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:13px 18px}
+  .prod-pic{position:relative;min-height:440px;overflow:hidden}
+  .dp .prod-pic{display:flex;gap:14px;justify-content:center;align-items:flex-start;padding:44px 24px 0;background:#181818;border-left:1px solid #2a2a2a}
+  .dp .prod-pic img{width:46%;max-width:210px;height:auto;display:block;border:1px solid #3a3a3a}
+  .dp .prod-pic img+img{margin-top:64px}
+  .du{--ac:#ffd60a}
+  .du .prod-pic{background:#ffd60a;clip-path:polygon(13% 0,100% 0,100% 100%,0 100%);display:grid;place-items:end center}
+  .du .prod-pic img{width:92%;max-width:460px;height:auto;display:block;margin:0 0 -13% 7%}
+  @media(max-width:820px){
+    .prod{grid-template-columns:1fr}
+    .prod-pic{min-height:0}
+    .dp .prod-pic{border-left:0;border-top:1px solid #2a2a2a;padding-top:28px;max-height:420px}
+    .du .prod-pic{clip-path:polygon(0 11%,100% 0,100% 100%,0 100%);padding-top:44px}
+    .du .prod-pic img{width:80%;max-width:340px;margin:0 0 -11%}
+    .nav-burger{margin-left:auto}
+    .prod-btn{align-self:stretch;text-align:center}
+  }
+  @media print{.prod{break-inside:avoid}}
   .cyno-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   .cyno-gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:var(--grad-soft);display:block;filter:grayscale(.12) contrast(1.03);transition:.3s}
   .cyno-gallery img:hover{filter:none;transform:translateY(-3px);border-color:#3a3a5c}
@@ -395,21 +429,18 @@
   <div class="wrap nav">
     <a class="brand" href="cynology.html" style="text-decoration:none"><b>S.LIFER</b></a>
     <div class="worlds" role="group" aria-label="Worlds">
-      <a href="index.html" data-en="AI Engineer">AI Engineer</a>
-      <a href="cynology.html" class="on" aria-current="true" data-en="Cynology">Кінологія</a>
+      <a href="index.html">AI Engineer</a>
+      <a href="cynology.html" class="on" aria-current="true">Кінологія</a>
     </div>
     <nav class="links" id="navlinks">
-      <a href="index.html" class="nav-articles" data-en="&larr; AI resume">&larr; AI-резюме</a>
-      <a href="#cyno-about" data-en="About">Про світ</a>
-      <a href="#project" data-en="Project">Проєкт</a>
-      <a href="#cyno-articles" data-en="Articles">Статті</a>
-      <a href="#gallery" data-en="Gallery">Галерея</a>
-      <a href="#contact" data-en="Contact">Контакти</a>
+      <a href="index.html" class="nav-articles">&larr; AI-резюме</a>
+      <a href="#cyno-about">Про світ</a>
+      <a href="#project">Проєкти</a>
+      <a href="#roadmap">Що далі</a>
+      <a href="#cyno-articles">Статті</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contact">Контакти</a>
     </nav>
-    <div class="lang" role="group" aria-label="Language">
-      <button id="ua" class="on" aria-pressed="true" onclick="setLang('ua')">UA</button>
-      <button id="en" aria-pressed="false" onclick="setLang('en')">EN</button>
-    </div>
     <button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">&#9776;</button>
   </div>
 </header>
@@ -432,93 +463,80 @@
 <!-- CYNOLOGY WORLD -->
 <section id="cyno-about" class="cyno-hero">
   <div class="wrap">
-    <div class="eyebrow" data-en="My other world">Мій другий світ</div>
-    <h1><span class="grad-text" data-en="Cynology">Кінологія</span></h1>
-    <p class="lead" data-en="Beyond engineering &mdash; a serious, hands-on passion for dogs: training, behaviour and canine science. Here I share what I learn and build my own AI platform around it &mdash; DogPlan.">Поза інженерією &mdash; серйозне, практичне захоплення собаками: дресура, поведінка та кінологія. Тут я ділюсь тим, що вивчаю, і будую навколо цього власну AI-платформу &mdash; DogPlan.</p>
-    <div class="pills">
-      <span class="pill" data-en="Training">Дресура</span>
-      <span class="pill" data-en="Behaviour">Поведінка</span>
-      <span class="pill" data-en="Canine science">Кінологія</span>
-    </div>
+    <div class="eyebrow">Мій другий світ</div>
+    <h1><span class="grad-text">Кінологія</span></h1>
+    <p class="lead">Тренуюся із собакою, вчуся і роблю для цього власні інструменти. DogPlan допомагає займатися, Дурбецало відповідає на питання.</p>
   </div>
 </section>
 
-<!-- PROJECT -->
+<!-- PROJECTS -->
 <section id="project" class="cyno-sec">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="sec-num">01 &middot; <span data-en="PROJECT">ПРОЄКТ</span></div>
-      <h2 data-en="My cynology <span class='grad-text'>project</span>">Мій кінологічний <span class="grad-text">проєкт</span></h2>
+      <h2>Два проєкти, <span class="grad-text">одна собача справа</span></h2>
     </div>
-    <div class="projects">
-      <div class="proj reveal">
-        <div class="proj-top">
-          <span class="proj-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="url(#g)" aria-hidden="true"><circle cx="5" cy="10" r="2"/><circle cx="9.5" cy="6" r="2.2"/><circle cx="14.5" cy="6" r="2.2"/><circle cx="19" cy="10" r="2"/><path d="M12 10c-3 0-6 2.6-6 5.4 0 1.8 1.4 3 3.2 3 1 0 1.9-.4 2.8-.4s1.8.4 2.8.4c1.8 0 3.2-1.2 3.2-3C18 12.6 15 10 12 10z"/></svg></span>
-          <div style="flex:1;min-width:200px">
-            <h3>DogPlan</h3>
-            <div class="role-line" data-en="AI dog-training platform &middot; my own product">AI-платформа для дресури собак &middot; власний продукт</div>
-          </div>
-          <span class="proj-tag" data-en="BETA">БЕТА</span>
+    <div class="prods">
+
+      <article class="prod dp reveal">
+        <div class="prod-txt">
+          <div class="prod-name">DogPlan</div>
+          <h3>Усе для занять <em>із собакою</em></h3>
+          <p>Сайт, який я проєктую і розробляю сам: для власників собак і кінологів. Відкрив, позначив заняття, пішов тренуватися.</p>
+          <ul>
+            <li><b>Календар</b> занять і навичок собаки</li>
+            <li><b>Дошка</b> для нотаток зі стікерами</li>
+            <li><b>Клікер</b> просто в телефоні</li>
+            <li><b>Профіль собаки</b>: догляд, вага, документи</li>
+            <li><b>Енциклопедія порід</b> і <b>місця поруч</b></li>
+          </ul>
+          <p>Безкоштовно. Вхід за кодом із пошти, без пароля.</p>
+          <a class="prod-btn" href="https://dogplan.net" target="_blank" rel="noopener">Відкрити DogPlan</a>
         </div>
-        <picture><source srcset="assets/cynology-cover.webp" type="image/webp"><img class="proj-img" src="assets/cynology-cover.png" alt="DogPlan" loading="lazy"></picture>
-        <p data-en="A platform for dog owners and trainers that I design and build end-to-end &mdash; from backend to content. Structured training plans, a smart AI assistant and gamification in one app.">Платформа для власників собак і кінологів, яку я проєктую та розробляю сам &mdash; від бекенду до контенту. Структуровані плани тренувань, розумний AI-асистент і гейміфікація в одному застосунку.</p>
-        <div class="proj-feats">
-          <div class="proj-feat"><span class="fi">&#129504;</span><div><h4 data-en="AI plans + cases">AI-плани + кейси</h4><p data-en="Curated plans that adapt to your situation via case rules">Куровані плани, що адаптуються під ситуацію правилами-кейсами</p></div></div>
-          <div class="proj-feat"><span class="fi">&#128172;</span><div><h4 data-en="RAG FAQ chat">RAG FAQ-чат</h4><p data-en="A gpt-4o assistant with knowledge-base search (pgvector)">Асистент на gpt-4o з пошуком по базі знань (pgvector)</p></div></div>
-          <div class="proj-feat"><span class="fi">&#127918;</span><div><h4 data-en="Gamified buddy">Buddy-гейміфікація</h4><p data-en="A virtual companion that grows as you train">Віртуальний компаньйон, що росте разом із тренуваннями</p></div></div>
-          <div class="proj-feat"><span class="fi">&#128200;</span><div><h4 data-en="Progress analytics">Аналітика прогресу</h4><p data-en="Stages, streaks and completion stats">Стадії, серії (streak) та статистика виконання</p></div></div>
+        <div class="prod-pic">
+          <img src="assets/cynology/products/dogplan-home.jpg" width="780" height="1688" alt="Головна сторінка DogPlan на телефоні" loading="lazy">
+          <img src="assets/cynology/products/dogplan-places.jpg" width="780" height="1688" alt="Екран «Місця» з вибором міста в DogPlan" loading="lazy">
         </div>
-        <div class="proj-stats">
-          <div><div class="v">126</div><div class="k" data-en="adaptation rules">правил адаптації</div></div>
-          <div><div class="v">52</div><div class="k" data-en="FAQ entries &middot; RAG">записи FAQ &middot; RAG</div></div>
-          <div><div class="v">21</div><div class="k" data-en="exercises per plan">вправа у плані</div></div>
+      </article>
+
+      <article class="prod du reveal">
+        <div class="prod-txt">
+          <div class="prod-name">Дурбецало</div>
+          <h3>ШІ-помічник, який <em>гавкає по суті</em></h3>
+          <p>Телеграм-бот для курсу кінології. Шукає відповідь у матеріалах курсу й показує, звідки її взяв.</p>
+          <ul>
+            <li><b>Жартує</b>, але не тоді, коли собаці зле: тоді одразу радить ветеринара</li>
+            <li><b>Може помилятися</b> і чесно про це каже: викладачі головніші</li>
+            <li><b>Мовна модель</b> працює на моєму ноутбуці, а не в хмарі</li>
+          </ul>
+          <div class="prod-state">Закрита проба</div>
         </div>
-        <div class="tags"><span>FastAPI</span><span>PostgreSQL + pgvector</span><span>OpenAI gpt-4o</span><span>Redis</span><span>JWT</span></div>
-      </div>
+        <div class="prod-pic">
+          <img src="assets/cynology/products/durbecalo.svg" width="640" height="640" alt="Дурбецало: усміхнений триголовий пес в окулярах" loading="lazy">
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
 
-<!-- ROADMAP -->
+<!-- NEXT -->
 <section id="roadmap" class="cyno-sec">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="sec-num">02 &middot; <span data-en="ROADMAP">ЩО ДАЛІ</span></div>
-      <h2 data-en="Where <span class='grad-text'>DogPlan</span> is heading">Куди рухається <span class="grad-text">DogPlan</span></h2>
-      <p class="lead" data-en="DogPlan is in beta and actively growing. Here's what already works and what's next.">DogPlan у беті й активно росте. Ось що вже працює і що попереду.</p>
+      <h2>Що <span class="grad-text">далі</span></h2>
     </div>
     <div class="tl reveal">
       <div class="tl-item now">
-        <div class="tl-head">
-          <span class="tl-role" data-en="First plan is live — recall">Перший план «Кличка» — живий</span>
-          <span class="tl-co" data-en="Now">Зараз</span>
-          <span class="tl-date" data-en="done">готово</span>
-        </div>
-        <p data-en="8 stages, 21 exercises and 16 cases. The AI chat assistant, the buddy gamification and progress analytics already work.">8 етапів, 21 вправа та 16 кейсів. AI-чат-помічник, buddy-гейміфікація й аналітика прогресу вже працюють.</p>
+        <div class="tl-head"><span class="tl-role">Кнопка для ідей та відгуків</span><span class="tl-co">DogPlan</span><span class="tl-date">готується</span></div>
+        <p>Щоб можна було сказати, чого не вистачає, просто з будь-якого екрана.</p>
       </div>
       <div class="tl-item">
-        <div class="tl-head">
-          <span class="tl-role" data-en="Plans for the rest of the basic commands">Плани для решти базових команд</span>
-          <span class="tl-co" data-en="Up next">Найближче</span>
-          <span class="tl-date" data-en="in progress">у роботі</span>
-        </div>
-        <p data-en="Sit, down, place, heel — built on the same structure: stages → exercises → daily steps.">Сидіти, лежати, місце, поруч — за тією ж структурою: етапи → вправи → щоденні кроки.</p>
+        <div class="tl-head"><span class="tl-role">Перевірка відповідей викладачами</span><span class="tl-co">Дурбецало</span><span class="tl-date">попереду</span></div>
+        <p>Спершу відповіді дивляться люди, які вчать собак щодня.</p>
       </div>
       <div class="tl-item">
-        <div class="tl-head">
-          <span class="tl-role" data-en="More cases and a deeper knowledge base">Більше кейсів і глибша база знань</span>
-          <span class="tl-co" data-en="Later">Далі</span>
-          <span class="tl-date" data-en="planned">заплановано</span>
-        </div>
-        <p data-en="Expanding how plans adapt to trickier situations, and what the AI assistant can answer.">Розширюємо адаптацію під складніші ситуації та відповіді AI-помічника.</p>
-      </div>
-      <div class="tl-item">
-        <div class="tl-head">
-          <span class="tl-role" data-en="Public release">Публічний реліз</span>
-          <span class="tl-co" data-en="Release">Реліз</span>
-          <span class="tl-date" data-en="ahead">попереду</span>
-        </div>
-        <p data-en="Open access for dog owners — beyond the beta.">Відкритий доступ для власників собак — поза бетою.</p>
+        <div class="tl-head"><span class="tl-role">Запуск для студентів курсу</span><span class="tl-co">Дурбецало</span><span class="tl-date">після перевірки</span></div>
+        <p>Бот приходить у чат курсу і допомагає між заняттями.</p>
       </div>
     </div>
   </div>
@@ -528,41 +546,40 @@
 <section id="cyno-articles" class="cyno-sec">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="sec-num">03 &middot; <span data-en="ARTICLES">СТАТТІ</span></div>
-      <h2 data-en="Cynology <span class='grad-text'>articles</span>">Статті з <span class="grad-text">кінології</span></h2>
-      <p class="lead" data-en="Notes and long-form pieces on training, behaviour and living with dogs.">Нотатки та лонгріди про дресуру, поведінку та життя із собаками.</p>
+      <h2>Статті з <span class="grad-text">кінології</span></h2>
+      <p class="lead">Нотатки та лонгріди про дресуру, поведінку та життя із собаками.</p>
     </div>
     <div class="projects">
 
       <a class="proj reveal art-card" href="dog-training-plans.html">
         <div class="proj-top">
           <span class="proj-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="url(#g)" aria-hidden="true"><circle cx="5" cy="10" r="2"/><circle cx="9.5" cy="6" r="2.2"/><circle cx="14.5" cy="6" r="2.2"/><circle cx="19" cy="10" r="2"/><path d="M12 10c-3 0-6 2.6-6 5.4 0 1.8 1.4 3 3.2 3 1 0 1.9-.4 2.8-.4s1.8.4 2.8.4c1.8 0 3.2-1.2 3.2-3C18 12.6 15 10 12 10z"/></svg></span>
-          <div style="flex:1;min-width:200px"><h3 data-en="How training plans work in DogPlan">Як влаштовані плани тренувань у DogPlan</h3><div class="role-line" data-en="DogPlan &middot; guide">DogPlan &middot; розбір</div></div>
-          <span class="proj-tag" data-en="ARTICLE">СТАТТЯ</span>
+          <div style="flex:1;min-width:200px"><h3>Як влаштовані плани тренувань у DogPlan</h3><div class="role-line">DogPlan 2026 &middot; розбір до оновлення</div></div>
+          <span class="proj-tag" >РАННЯ ВЕРСІЯ</span>
         </div>
-        <p data-en="Not chatbot tips, but a curated step-by-step program: stages, exercises and 126 adaptation rules that fit your dog. The first plan &mdash; recall.">Не поради від чат-бота, а курована покрокова програма: етапи, вправи та 126 правил адаптації під ситуацію. Перший план &mdash; «Кличка».</p>
-        <div class="tags"><span data-en="Plans">Плани</span><span data-en="Cases">Кейси</span><span data-en="For owners">Для власників</span></div>
-        <span class="proj-link" data-en="Read &rarr;">Читати &rarr;</span>
+        <p>Не поради від чат-бота, а курована покрокова програма: етапи, вправи та 126 правил адаптації під ситуацію. Перший план &mdash; «Кличка».</p>
+        <div class="tags"><span>Плани</span><span>Кейси</span><span>Для власників</span></div>
+        <span class="proj-link">Читати &rarr;</span>
       </a>
 
       <a class="proj reveal art-card" href="dogplan-under-the-hood.html">
         <div class="proj-top">
           <span class="proj-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></span>
-          <div style="flex:1;min-width:200px"><h3 data-en="DogPlan under the hood">DogPlan під капотом</h3><div class="role-line" data-en="Engineering deep-dive &middot; AI world">Інженерний розбір &middot; світ AI</div></div>
-          <span class="proj-tag" data-en="CASE">КЕЙС</span>
+          <div style="flex:1;min-width:200px"><h3>DogPlan під капотом</h3><div class="role-line">Інженерний розбір &middot; до оновлення</div></div>
+          <span class="proj-tag" >РАННЯ ВЕРСІЯ</span>
         </div>
-        <p data-en="How DogPlan is built inside: the Case Rules Engine, RAG-powered Q&amp;A on pgvector, the buddy state machine and first-party analytics. For the tech-curious.">Як DogPlan влаштований зсередини: Case Rules Engine, RAG-чат на pgvector, state-machine улюбленця та first-party аналітика. Для тих, кому цікава технічна сторона.</p>
-        <div class="tags"><span>FastAPI</span><span>RAG</span><span data-en="Solo product">Власний продукт</span></div>
-        <span class="proj-link" data-en="Read &rarr;">Читати &rarr;</span>
+        <p>Як DogPlan влаштований зсередини: Case Rules Engine, RAG-чат на pgvector, state-machine улюбленця та first-party аналітика. Для тих, кому цікава технічна сторона.</p>
+        <div class="tags"><span>FastAPI</span><span>RAG</span><span>Власний продукт</span></div>
+        <span class="proj-link">Читати &rarr;</span>
       </a>
 
       <div class="proj reveal art-soon">
         <div class="proj-top">
           <span class="proj-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5.5-1.8-8-.8V19c2.5-1 6-.8 8 .8 2-1.6 5.5-1.8 8-.8V5.2c-2.5-1-6-.8-8 .8z"/><line x1="12" y1="6" x2="12" y2="19.8"/></svg></span>
-          <div style="flex:1;min-width:200px"><h3 data-en="More coming">Більше — скоро</h3><div class="role-line" data-en="In preparation">Готується</div></div>
-          <span class="proj-tag" data-en="SOON">СКОРО</span>
+          <div style="flex:1;min-width:200px"><h3>Більше — скоро</h3><div class="role-line">Готується</div></div>
+          <span class="proj-tag">СКОРО</span>
         </div>
-        <p data-en="This grid will fill up with cynology write-ups over time.">Ця сітка поступово наповниться матеріалами з кінології.</p>
+        <p>Ця сітка поступово наповниться матеріалами з кінології.</p>
       </div>
 
     </div>
@@ -573,9 +590,8 @@
 <section id="gallery" class="cyno-sec">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="sec-num">04 &middot; <span data-en="GALLERY">ГАЛЕРЕЯ</span></div>
-      <h2 data-en="Training <span class='grad-text'>photos</span>">Фото з <span class="grad-text">тренувань</span></h2>
-      <p class="lead" data-en="A few moments from training with my dog.">Кілька моментів із наших тренувань.</p>
+      <h2>Фото з <span class="grad-text">тренувань</span></h2>
+      <p class="lead">Кілька моментів із наших тренувань.</p>
     </div>
     <div class="cyno-gallery reveal">
       <picture><source srcset="assets/cynology/dog-01.webp" type="image/webp"><img src="assets/cynology/dog-01.jpg" alt="Станіслав із собакою на тренуванні" loading="lazy"></picture>
@@ -596,9 +612,9 @@
 <!-- FOOTER / CONTACT -->
 <footer id="contact">
   <div class="wrap">
-    <div class="sec-num reveal">05 &middot; <span data-en="CONTACT">КОНТАКТИ</span></div>
-    <h2 class="reveal" data-en="Let&rsquo;s talk">Давай поспілкуємось</h2>
-    <p class="lead reveal" data-en="Open to AI engineering / AI product roles at the intersection of BA, product and engineering.">Відкритий до ролей AI engineering / AI product на стику BA, продукту та інженерії.</p>
+    <div class="sec-num reveal">05 &middot; <span>КОНТАКТИ</span></div>
+    <h2 class="reveal">Давай поспілкуємось</h2>
+    <p class="lead reveal">Відкритий до ролей AI engineering / AI product на стику BA, продукту та інженерії.</p>
     <div class="fcontacts reveal">
       <a class="pill" href="tel:+380509872823" style="text-decoration:none">📞 +380 50 987 28 23</a>
       <a class="pill" href="mailto:stanislavlifer6mail@gmail.com" style="text-decoration:none">✉️ stanislavlifer6mail@gmail.com</a>
@@ -606,32 +622,17 @@
       <a class="pill" href="https://t.me/stasmike14" target="_blank" rel="noopener" style="text-decoration:none">✈️ Telegram: @stasmike14</a>
       <span class="pill">📍 Kyiv, Ukraine</span>
     </div>
-    <div class="copyright" data-en="&copy; 2026 Stanislav Lifer &middot; AI Engineer">&copy; 2026 Станіслав Ліфер &middot; AI Engineer</div>
+    <div class="copyright">&copy; 2026 Станіслав Ліфер &middot; AI Engineer</div>
   </div>
 </footer>
 
 <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="0.55" stop-color="#e5397f"/><stop offset="1" stop-color="#ff7a45"/></linearGradient></defs></svg>
 <script>
-// ---------- i18n ----------
-function setLang(lang){
-  document.querySelectorAll('[data-en]').forEach(el=>{
-    if(el.dataset.ua===undefined) el.dataset.ua = el.innerHTML;
-    el.innerHTML = (lang==='en') ? el.dataset.en : el.dataset.ua;
-  });
-  document.documentElement.lang = (lang==='en')?'en':'uk';
-  document.getElementById('ua').classList.toggle('on', lang!=='en');
-  document.getElementById('en').classList.toggle('on', lang==='en');
-  document.getElementById('ua').setAttribute('aria-pressed', lang!=='en');
-  document.getElementById('en').setAttribute('aria-pressed', lang==='en');
-  try{ localStorage.setItem('lifer-lang', lang); }catch(e){}
-}
 // ---------- reveal on scroll ----------
 const revObs = new IntersectionObserver((entries)=>{
   entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); revObs.unobserve(e.target); }});
 },{threshold:0.12});
 document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
-// ---------- restore language ----------
-try{ const saved = localStorage.getItem('lifer-lang'); if(saved==='en') setLang('en'); }catch(e){}
 </script>
 </body>
 </html>
